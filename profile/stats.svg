@@ -1,15 +1,15 @@
 
       <svg
-        width="304"
+        width="308.63333320617676"
         height="195"
-        viewBox="0 0 304 195"
+        viewBox="0 0 308.63333320617676 195"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Baraa Jridi&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 27, Total PRs: 11, Total Issues: 0, Contributed to (last year): 0</desc>
+        <title id="titleId">Baraa Djeridi&#39;s GitHub Stats, Rank: C+</title>
+        <desc id="descId">Total Stars Earned: 5, Total Commits  (last year) : 31, Total PRs: 11, Total Issues: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 214.1840912735557;
+        stroke-dashoffset: 213.75542748378746;
       }
     }
   
@@ -117,7 +117,7 @@
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="303"
+          width="307.63333320617676"
           fill="#ffffff00"
           stroke-opacity="0"
         />
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Baraa Jridi&#39;s GitHub Stats</text>
+      >Baraa Djeridi&#39;s GitHub Stats</text>
     </g>
       </g>
     
@@ -173,7 +173,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >27</text>
+      >31</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
